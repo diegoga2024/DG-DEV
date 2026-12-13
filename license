@@ -1,0 +1,107 @@
+# ACUERDO DE LICENCIA DE USO
+## Productos de DG DΞV / DGP para Roblox
+
+**Última actualización:** [DD/MM/AAAA]  
+**Licenciante:** [nombre legal de la persona o entidad titular de los derechos], que publica sus productos bajo la marca **DG DΞV**, como parte de **DGP**.  
+**Producto:** [nombre y versión del producto].  
+**Contacto para licencias y soporte:** [correo o medio de contacto].
+
+Al adquirir, descargar, instalar, activar o utilizar el Producto, aceptas las condiciones de este acuerdo. Si no las aceptas, no instales ni utilices el Producto.
+
+## 1. Definiciones
+
+**Producto** comprende los archivos, modelos, scripts, interfaces, recursos, documentación, actualizaciones y componentes que el Licenciante identifique como parte del producto indicado arriba.
+
+**Usuario autorizado** es la persona, grupo o entidad a quien se concedió legítimamente la licencia, dentro del alcance indicado en su compra o autorización.
+
+**Experiencia autorizada** es una experiencia de Roblox que el Usuario autorizado posee, administra o está autorizado a desarrollar, dentro del alcance de esta licencia.
+
+## 2. Titularidad
+
+El Producto pertenece al Licenciante o a sus respectivos titulares. Este acuerdo concede permisos limitados de uso; no transfiere la propiedad del Producto ni sus derechos de autor, marcas, diseños, scripts u otros derechos.
+
+Los nombres **DG DΞV** y **DGP**, sus marcas y sus identificadores siguen perteneciendo a sus respectivos titulares. No se concede permiso para presentarse como creador, propietario o representante oficial del Producto o de esas marcas.
+
+## 3. Permiso de uso
+
+Siempre que cumplas este acuerdo y las condiciones de adquisición, el Licenciante te concede una licencia **limitada, no exclusiva, no transferible y revocable por incumplimiento** para instalar y utilizar el Producto en:
+
+**Alcance autorizado:** [indicar cantidad de experiencias, cuentas, grupos u otro límite aplicable].
+
+Si la documentación del Producto lo permite, puedes integrar y utilizar el Producto dentro de una experiencia de Roblox autorizada. No puedes ofrecer el Producto como descarga, recurso independiente o producto propio.
+
+El uso solo está permitido para la finalidad descrita en la página de venta, autorización o documentación del Producto. Si esas condiciones difieren de este documento, prevalece la condición más específica comunicada al Usuario autorizado, siempre que sea compatible con la ley aplicable.
+
+## 4. Integridad y modificaciones
+
+El Producto debe conservar sus scripts, estructura y componentes internos originales cuando la documentación indique que son necesarios para su funcionamiento o compatibilidad con **DGFX** u otros productos de **DGP**.
+
+No está permitido, salvo autorización escrita del Licenciante:
+
+- Modificar, traducir, adaptar o crear derivados de los scripts o componentes internos.
+- Eliminar, cambiar o eludir la activación, validación de licencia, controles de compatibilidad o avisos de titularidad.
+- Descompilar, extraer, intentar obtener el código fuente o investigar el funcionamiento interno del Producto con el propósito de copiarlo o eludir sus controles.
+- Separar sus componentes para publicarlos, venderlos o distribuirlos por su cuenta.
+- Compartir el archivo original, la clave de activación o una copia del Producto con personas no autorizadas.
+
+Puedes cambiar únicamente los ajustes que la documentación identifique expresamente como configurables. Si alteras archivos o componentes protegidos, el Producto puede dejar de funcionar o perder compatibilidad, y el Licenciante puede no ofrecer soporte para esa copia.
+
+## 5. Activación y solicitudes HTTP
+
+Algunos productos pueden requerir conexión a Internet y validación de licencia para activarse, verificar compatibilidad o funcionar correctamente. Cuando la documentación lo indique, el Usuario autorizado debe habilitar **Allow HTTP Requests** en Roblox Studio:
+
+`File > Experience Settings > Security > Allow HTTP Requests`
+
+La opción es necesaria para que `HttpService` pueda comunicarse con servicios web externos. Roblox explica este requisito en su [documentación de HttpService](https://create.roblox.com/docs/cloud-services/http-service).
+
+**Dominio o dominios utilizados:** [indicar los dominios HTTPS exactos].  
+**Finalidad de las solicitudes:** [por ejemplo, activar o validar la licencia; especificar cualquier otra finalidad].  
+**Datos enviados:** [enumerar exactamente los datos transmitidos por el Producto].  
+**Periodo de conservación:** [indicar el periodo o explicar que no se conservan, si corresponde].  
+**Aviso de privacidad:** [enlace o ubicación del aviso].
+
+El Producto no debe solicitar ni enviar contraseñas de Roblox, cookies de sesión, códigos de verificación en dos pasos ni credenciales personales del Usuario. No compartas tu clave de licencia públicamente.
+
+Si las solicitudes HTTP están deshabilitadas, el dominio no está disponible, la conexión falla o la activación no puede validarse, las funciones que dependan de ese servicio podrían no activarse o no funcionar temporalmente. El Usuario debe consultar la documentación y contactar al Licenciante si necesita ayuda. El Licenciante no garantiza que un servicio externo o una conexión a Internet esté disponible sin interrupciones.
+
+## 6. Restricciones de redistribución
+
+No puedes vender, alquilar, sublicenciar, regalar, publicar, alojar o redistribuir el Producto o partes sustanciales de este como archivo o recurso independiente. Tampoco puedes reclamar su autoría, eliminar avisos de propiedad, utilizarlo para crear una copia competidora ni permitir que otra persona acceda a una copia no autorizada.
+
+La publicación de una experiencia que utiliza el Producto solo está permitida en la medida en que el permiso de uso del Producto lo autorice y no convierta sus archivos o componentes en una descarga independiente.
+
+## 7. Activación, claves y cumplimiento
+
+La clave o método de activación, si existe, se concede al Usuario autorizado para el alcance definido en la sección 3. No la compartas ni la uses para activar copias fuera de ese alcance.
+
+El Licenciante puede suspender o revocar una activación cuando existan indicios razonables de uso fraudulento, distribución no autorizada o incumplimiento de este acuerdo. Cuando sea posible, informará al Usuario y le dará oportunidad de resolver el problema. Esta sección no elimina los derechos que la legislación aplicable otorgue al Usuario.
+
+## 8. Actualizaciones y soporte
+
+Las actualizaciones, nuevas versiones y soporte se ofrecen únicamente si se anuncian o incluyen expresamente con el Producto. La compra o descarga no garantiza actualizaciones futuras, soporte permanente ni compatibilidad con cambios de Roblox, salvo que se indique por escrito.
+
+Cada versión puede tener requisitos distintos. Revisa la documentación de la versión que instalas.
+
+## 9. Componentes de terceros
+
+El Producto puede depender de servicios, herramientas o componentes de terceros. Estos pueden estar sujetos a sus propios términos y políticas. Este acuerdo no concede derechos sobre componentes que pertenezcan a terceros.
+
+## 10. Terminación de la licencia
+
+La licencia termina si el Usuario deja de cumplir sus condiciones y no corrige el incumplimiento dentro del plazo indicado por el Licenciante, cuando corresponda. Al terminar la licencia, el Usuario debe dejar de utilizar el Producto y eliminar las copias que no tenga derecho a conservar.
+
+La terminación no anula los derechos que no puedan limitarse o eliminarse conforme a la ley aplicable.
+
+## 11. Garantías y responsabilidad
+
+El Producto se proporciona según las características y condiciones descritas en su documentación o página de adquisición. Salvo que se indique expresamente lo contrario, el Licenciante no promete que funcionará sin interrupciones, errores o incompatibilidades con servicios de terceros.
+
+En la medida permitida por la ley aplicable, el Licenciante no será responsable por daños indirectos derivados del uso o la imposibilidad de uso del Producto. Nada en este acuerdo limita derechos o responsabilidades que la ley no permita limitar.
+
+## 12. Ley aplicable y contacto
+
+La ley aplicable y la jurisdicción competente serán: [indicar país o región después de recibir asesoría apropiada]. Si tienes preguntas sobre permisos, activación, compatibilidad o soporte, contacta al Licenciante en [medio de contacto].
+
+## 13. Aceptación
+
+Al descargar, instalar, activar o utilizar el Producto, confirmas que has leído y aceptas este acuerdo, y que tienes autorización para aceptar estas condiciones en nombre del Usuario autorizado.
