@@ -1,47 +1,120 @@
-# DG DΞV
+DG DΞV™
 
-## Desarrollo para Roblox como parte de DGP
+Creative Technology · Visual Effects · Live Production
 
-Soy creador y desarrollador de proyectos para Roblox. En este perfil comparto mi camino aprendiendo, probando ideas y construyendo juegos, sistemas y productos para Roblox. Formo parte de DGP y me interesa crear proyectos que funcionen bien, sean fáciles de integrar y ofrezcan una experiencia entretenida a quienes los utilizan.
+DG DΞV is a technology and creative production ecosystem focused on developing advanced visual systems, special effects technologies, concert production tools and digital experiences.
 
-Este GitHub es el lugar donde organizo mis proyectos y muestro parte del trabajo que voy realizando. Aquí puedes encontrar avances, pruebas, recursos y productos relacionados con el desarrollo en Roblox. Cada proyecto puede estar en una etapa diferente: algunos pueden seguir en desarrollo mientras mejoro sus funciones, reviso su compatibilidad o preparo nuevas ideas.
+The ecosystem brings together specialized platforms and technologies designed to support professional productions, live entertainment and creative industries.
 
-## Mi enfoque
+---
 
-Crear un juego implica mucho más que tener una idea. También hay que pensar en las mecánicas, los sistemas, la interacción con el jugador y la manera en que cada elemento se conecta con los demás. Me gusta trabajar en esas partes y aprender cómo convertir una idea inicial en una experiencia que otras personas puedan probar.
+Ecosystem
 
-En mis proyectos exploro distintos estilos y posibilidades dentro de Roblox. Puedo trabajar en sistemas interactivos, funciones para juegos, herramientas, mecánicas y otros recursos relacionados con la plataforma. Mi objetivo es seguir mejorando cada proyecto y aprender algo nuevo durante el proceso.
+DG DΞV operates through specialized technology projects, including DGFX and DGKIT.
 
-El desarrollo también incluye hacer pruebas, encontrar problemas y corregirlos. A veces una función necesita varios ajustes antes de funcionar como esperaba. Cada cambio y cada prueba me ayudan a entender mejor Roblox Studio y a crear proyectos más completos.
+DGFX — Special Effects & Visual Technology
 
-## Herramientas y aprendizaje
+DGFX focuses on the development and integration of visual effects, special effects and production technologies.
 
-Utilizo **Roblox Studio** para crear y organizar proyectos, y **Luau** para desarrollar scripts y funciones. Sigo aprendiendo sobre ambas herramientas y explorando maneras de usarlas en diferentes tipos de experiencias.
+Core areas:
 
-Me interesa entender cómo se relacionan los scripts, los objetos y las mecánicas dentro de un proyecto. También busco que los recursos estén organizados y que sus componentes necesarios trabajen juntos correctamente.
+- Pyrotechnic effects systems
+- Visual effects (VFX)
+- Motion graphics
+- Digital compositing
+- Visual environments
+- Special effects technologies
+- Production visualization systems
 
-## Proyectos y productos
+DGKIT — The Complete Concert Effects System
 
-Los proyectos de este perfil están relacionados con Roblox y con el trabajo de DG DΞV dentro de DGP. Algunos pueden ser experimentos o avances en desarrollo; otros pueden estar preparados para usarse como productos en experiencias de Roblox.
+DGKIT is a modular concert-effects system designed for live productions, festivals, stages and professional entertainment environments.
 
-Cada repositorio puede incluir información específica sobre el contenido, la versión, la compatibilidad y las instrucciones de uso. Antes de utilizar un producto, revisa su documentación y el archivo `LICENSE` correspondiente. Si un producto depende de otros recursos de DG DΞV o DGP, conserva sus componentes y sigue las indicaciones del proyecto para que puedan funcionar correctamente.
+Available systems:
 
-## Compatibilidad y modificaciones
+System| Description
+Q7| Effects system
+Lasers| Laser effects
+Profile| Profile lighting
+Strobes| Strobe effects
+Atomics| Atomic effects
+Display| Visual display systems
+Lines| Linear effects
+Magic Blade| Blade effects
+JBC1| Effects system
+Blinders| Professional blinder effects
+Follow Spotlight| Follow-spot systems
+Drones| Aerial visual effects
 
-Algunos productos están diseñados para funcionar con una estructura concreta y pueden depender de sus scripts, objetos o configuraciones originales. Cambiar o quitar esas partes puede afectar su funcionamiento o su compatibilidad con DGFX y otros productos de DGP.
+Product configurations:
 
-Por ese motivo, los productos que indiquen que deben conservarse sin modificaciones se deben utilizar manteniendo su estructura original. Si necesitas una adaptación o tienes dudas sobre la compatibilidad, consulta la documentación del producto antes de cambiar sus componentes.
+- Standard
+- Pro
+- Complete
 
-## Licencia y uso
+Additional capabilities depend on the selected configuration. Blinders and Follow Spotlight are available in Pro and Complete, while Drones require Complete.
 
-Los productos y archivos de DG DΞV se rigen por las condiciones indicadas en el archivo `LICENSE` de cada repositorio. Salvo que ese archivo diga expresamente lo contrario, no se concede permiso para modificar, revender, redistribuir o publicar copias independientes de los productos.
+Pyrotechnics are managed separately through DGFX.
 
-Cuando se permita su uso en una experiencia de Roblox, el permiso se limita al uso descrito en la licencia y la documentación. La licencia no convierte los archivos en técnicamente imposibles de editar; establece las condiciones bajo las que se pueden utilizar. Si un repositorio no incluye una licencia, no asumas que tienes permiso para reutilizar o modificar su contenido.
+---
 
-## Objetivo
+Technology & Development
 
-Quiero seguir aprendiendo, desarrollar nuevas ideas y mejorar mis proyectos para Roblox como parte de DGP. Cada avance representa una oportunidad para practicar, descubrir nuevas posibilidades y crear productos más completos.
+DG DΞV focuses on:
 
-Gracias por visitar mi perfil y conocer el trabajo de DG DΞV. Sigue los repositorios para ver nuevos proyectos, actualizaciones y avances de desarrollo.
+- Software and hardware integration.
+- Real-time visual technologies.
+- Professional live-production systems.
+- Modular and scalable architectures.
+- Digital production environments.
+- Advanced creative technologies.
 
-**DG DΞV — creando, aprendiendo y desarrollando para Roblox como parte de DGP.**
+---
+
+Project Structure
+
+DG-DEV/
+│
+├── DGFX/
+│   ├── VFX/
+│   ├── Pyrotechnics/
+│   ├── Motion-Graphics/
+│   └── Visual-Systems/
+│
+├── DGKIT/
+│   ├── Q7/
+│   ├── Lasers/
+│   ├── Profile/
+│   ├── Strobes/
+│   ├── Atomics/
+│   ├── Display/
+│   ├── Lines/
+│   ├── Magic-Blade/
+│   ├── JBC1/
+│   └── Modules/
+│
+├── Documentation/
+├── Resources/
+└── README.md
+
+---
+
+Philosophy
+
+DG DΞV combines creative engineering, technology and production systems into a unified ecosystem.
+
+Each project is developed with an emphasis on modularity, scalability, technical reliability and professional applications.
+
+---
+
+Official Projects
+
+- DG DΞV — Technology and creative ecosystem.
+- DGFX — Special Effects & Visual Technology.
+- DGKIT — Concert Effects System.
+
+---
+
+© 2026–2027 DG DΞV™. All rights reserved.
+
+Creative Technology. Engineered for Production.
