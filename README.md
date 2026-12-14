@@ -1,80 +1,78 @@
-DG DΞV™
+# DG DΞV™
 
-Creative Technology · Visual Effects · Live Production
+«Creative Technology · Visual Effects · Live Production»
 
-DG DΞV is a technology and creative production ecosystem focused on developing advanced visual systems, special effects technologies, concert production tools and digital experiences.
-
-The ecosystem brings together specialized platforms and technologies designed to support professional productions, live entertainment and creative industries.
-
----
+DG DΞV is a technology and creative ecosystem focused on the development of visual effects, special effects, concert production systems and digital technologies.
 
 Ecosystem
 
-DG DΞV operates through specialized technology projects, including DGFX and DGKIT.
+DG DΞV consists of two main technology divisions:
 
 DGFX — Special Effects & Visual Technology
 
-DGFX focuses on the development and integration of visual effects, special effects and production technologies.
+DGFX focuses on visual technologies and special effects for professional productions.
 
-Core areas:
+Main areas:
 
-- Pyrotechnic effects systems
-- Visual effects (VFX)
-- Motion graphics
-- Digital compositing
-- Visual environments
-- Special effects technologies
-- Production visualization systems
+- Visual Effects (VFX)
+- Motion Graphics
+- Digital Compositing
+- Pyrotechnic Effects
+- Visual Systems
+- Production Technologies
+- Digital Environments
 
-DGKIT — The Complete Concert Effects System
+DGKIT — Concert Effects System
 
-DGKIT is a modular concert-effects system designed for live productions, festivals, stages and professional entertainment environments.
+DGKIT is a modular effects system designed for concerts, festivals, live entertainment and professional stage productions.
 
-Available systems:
+Systems and modules:
 
-System| Description
-Q7| Effects system
-Lasers| Laser effects
-Profile| Profile lighting
-Strobes| Strobe effects
-Atomics| Atomic effects
-Display| Visual display systems
-Lines| Linear effects
-Magic Blade| Blade effects
-JBC1| Effects system
-Blinders| Professional blinder effects
-Follow Spotlight| Follow-spot systems
-Drones| Aerial visual effects
+- Q7
+- Lasers
+- Profile
+- Strobes
+- Atomics
+- Display
+- Lines
+- Magic Blade
+- JBC1
+- Blinders
+- Follow Spotlight
+- Drones
 
-Product configurations:
+DGKIT Configurations
 
-- Standard
-- Pro
-- Complete
+Feature| Standard| Pro| Complete
+Q7| ✓| ✓| ✓
+Lasers| ✓| ✓| ✓
+Profile| ✓| ✓| ✓
+Strobes| ✓| ✓| ✓
+Atomics| ✓| ✓| ✓
+Display| ✓| ✓| ✓
+Lines| ✓| ✓| ✓
+Magic Blade| ✓| ✓| ✓
+JBC1| ✓| ✓| ✓
+Blinders| -| ✓| ✓
+Follow Spotlight| -| ✓| ✓
+Drones| -| -| ✓
 
-Additional capabilities depend on the selected configuration. Blinders and Follow Spotlight are available in Pro and Complete, while Drones require Complete.
-
-Pyrotechnics are managed separately through DGFX.
-
----
+Pyrotechnic systems are managed separately through DGFX.
 
 Technology & Development
 
 DG DΞV focuses on:
 
-- Software and hardware integration.
+- Hardware and software integration.
 - Real-time visual technologies.
-- Professional live-production systems.
-- Modular and scalable architectures.
+- Modular production systems.
+- Professional entertainment technologies.
+- Scalable technical architectures.
 - Digital production environments.
-- Advanced creative technologies.
 
----
-
-Project Structure
+Repository Structure
 
 DG-DEV/
-│
 ├── DGFX/
 │   ├── VFX/
 │   ├── Pyrotechnics/
@@ -97,24 +95,27 @@ DG-DEV/
 ├── Resources/
 └── README.md
 
+Core Principles
+
+- Innovation: Developing new creative technologies.
+- Integration: Connecting hardware and software.
+- Modularity: Flexible and scalable systems.
+- Reliability: Professional production standards.
+- Creativity: Expanding visual and entertainment possibilities.
+
+Divisions
+
+Division| Focus
+DG DΞV| Technology ecosystem
+DGFX| Special Effects & Visual Technology
+DGKIT| Concert Effects System
+
+License
+
+Copyright © 2026–2027 DG DΞV™.
+
+All rights reserved.
+
 ---
 
-Philosophy
-
-DG DΞV combines creative engineering, technology and production systems into a unified ecosystem.
-
-Each project is developed with an emphasis on modularity, scalability, technical reliability and professional applications.
-
----
-
-Official Projects
-
-- DG DΞV — Technology and creative ecosystem.
-- DGFX — Special Effects & Visual Technology.
-- DGKIT — Concert Effects System.
-
----
-
-© 2026–2027 DG DΞV™. All rights reserved.
-
-Creative Technology. Engineered for Production.
+DG DΞV™ — Creative Technology. Engineered for Production.
